@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane prefHeight="810.0" prefWidth="1440.0"
+            style="-fx-background-color: #180c18;"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ImageView fitHeight="810.0" fitWidth="1440.0" preserveRatio="false">
+            <image>
+                <Image url="@images/cartel/car-background.png" />
+            </image>
+        </ImageView>
+        <AnchorPane prefHeight="810.0" prefWidth="1440.0"
+                    style="-fx-background-color: linear-gradient(to right, rgba(83,15,50,0.66), rgba(36,13,48,0.16), rgba(20,8,22,0.10));" />
+
+        <AnchorPane prefHeight="66.0" prefWidth="1440.0" style="-fx-background-color: rgba(76,24,74,0.78);">
+            <children>
+                <Label layoutX="23.0" layoutY="0.0" text="JavaFx UI: Car Rental System Design"
+                       style="-fx-text-fill: white; -fx-font-size: 18; -fx-font-weight: bold;" />
+                <HBox layoutX="34.0" layoutY="26.0" spacing="34.0">
+                    <children>
+                        <Label text="Rent" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+                        <Label text="Brand" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+                        <Label text="Scorditions" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+                        <Label text="Offers" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+                    </children>
+                </HBox>
+                <Label layoutX="1059.0" layoutY="19.0" text="⌕" style="-fx-text-fill: white; -fx-font-size: 28;" />
+                <Label layoutX="1096.0" layoutY="24.0" text="Car Brand....." style="-fx-text-fill: rgba(255,255,255,0.72); -fx-font-family: Georgia; -fx-font-size: 14;" />
+                <Label layoutX="1287.0" layoutY="24.0" text="Login" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+                <Line endY="32.0" layoutX="1341.0" layoutY="17.0" stroke="white" strokeWidth="2.0" />
+                <Label layoutX="1360.0" layoutY="24.0" text="Register" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 14;" />
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="75.0" layoutY="145.0" text="WE ARE OPEN 24/24 INCLUDING MAJOR HOLIDAYS"
+               style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 13; -fx-font-weight: bold;" />
+        <Label layoutX="75.0" layoutY="181.0" text="Plane Your Trip"
+               style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 47;" />
+        <Label layoutX="75.0" layoutY="267.0" text="With Auto Leasing"
+               style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 47;" />
+        <Label layoutX="75.0" layoutY="349.0" text="Rent a Car Online Today &amp; Enjoy The Best Deal, Rent &amp; Accessories"
+               style="-fx-text-fill: rgba(255,255,255,0.90); -fx-font-family: Georgia; -fx-font-size: 13;" />
+        <Button focusTraversable="false" layoutX="75.0" layoutY="383.0" prefHeight="49.0" prefWidth="128.0" text="Join"
+                style="-fx-background-color: #ff324d; -fx-background-radius: 25; -fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 6, 0, 0, 4);" />
+        <Button focusTraversable="false" layoutX="247.0" layoutY="383.0" prefHeight="49.0" prefWidth="128.0" text="Reviews"
+                style="-fx-background-color: rgba(61,38,86,0.86); -fx-background-radius: 25; -fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 6, 0, 0, 4);" />
+
+        <AnchorPane layoutX="15.0" layoutY="560.0" prefHeight="230.0" prefWidth="230.0"
+                    style="-fx-background-color: rgba(83,35,84,0.88); -fx-background-radius: 18;">
+            <children>
+                <Label layoutX="16.0" layoutY="18.0" text="1 Week" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17;" />
+                <Label layoutX="177.0" layoutY="16.0" text="01" style="-fx-text-fill: #ff3250; -fx-font-family: Georgia; -fx-font-size: 25;" />
+                <Label layoutX="16.0" layoutY="55.0" text="Small Rental Package" style="-fx-text-fill: #d72a54; -fx-font-family: Georgia; -fx-font-size: 13;" />
+                <Label layoutX="16.0" layoutY="93.0" text="Price" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 16;" />
+                <Label alignment="CENTER_RIGHT" layoutX="125.0" layoutY="86.0" prefWidth="88.0" text="\$200" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 27;" />
+                <Button focusTraversable="false" layoutX="15.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="More" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 20; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+                <Button focusTraversable="false" layoutX="122.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="Rent" style="-fx-background-color: #ff3250; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="279.0" layoutY="560.0" prefHeight="230.0" prefWidth="230.0"
+                    style="-fx-background-color: rgba(83,35,84,0.88); -fx-background-radius: 18;">
+            <children>
+                <Label layoutX="16.0" layoutY="18.0" text="2 Weeks" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17;" />
+                <Label layoutX="177.0" layoutY="16.0" text="02" style="-fx-text-fill: #ff3250; -fx-font-family: Georgia; -fx-font-size: 25;" />
+                <Label layoutX="16.0" layoutY="55.0" text="Medium Rental Package" style="-fx-text-fill: #d72a54; -fx-font-family: Georgia; -fx-font-size: 13;" />
+                <Label layoutX="16.0" layoutY="93.0" text="Price" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 16;" />
+                <Label alignment="CENTER_RIGHT" layoutX="125.0" layoutY="86.0" prefWidth="88.0" text="\$400" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 27;" />
+                <Button focusTraversable="false" layoutX="15.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="More" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 20; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+                <Button focusTraversable="false" layoutX="122.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="Rent" style="-fx-background-color: #ff3250; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="543.0" layoutY="560.0" prefHeight="230.0" prefWidth="230.0"
+                    style="-fx-background-color: rgba(83,35,84,0.88); -fx-background-radius: 18;">
+            <children>
+                <Label layoutX="16.0" layoutY="18.0" text="3 Weeks" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17;" />
+                <Label layoutX="177.0" layoutY="16.0" text="03" style="-fx-text-fill: #ff3250; -fx-font-family: Georgia; -fx-font-size: 25;" />
+                <Label layoutX="16.0" layoutY="55.0" text="Big Rental Package" style="-fx-text-fill: #d72a54; -fx-font-family: Georgia; -fx-font-size: 13;" />
+                <Label layoutX="16.0" layoutY="93.0" text="Price" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 16;" />
+                <Label alignment="CENTER_RIGHT" layoutX="125.0" layoutY="86.0" prefWidth="88.0" text="\$600" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 27;" />
+                <Button focusTraversable="false" layoutX="15.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="More" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 20; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+                <Button focusTraversable="false" layoutX="122.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="Rent" style="-fx-background-color: #ff3250; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="807.0" layoutY="560.0" prefHeight="230.0" prefWidth="230.0"
+                    style="-fx-background-color: rgba(83,35,84,0.88); -fx-background-radius: 18;">
+            <children>
+                <Label layoutX="16.0" layoutY="18.0" text="1 Month" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 17;" />
+                <Label layoutX="177.0" layoutY="16.0" text="04" style="-fx-text-fill: #ff3250; -fx-font-family: Georgia; -fx-font-size: 25;" />
+                <Label layoutX="16.0" layoutY="55.0" text="Premium Rental Package" style="-fx-text-fill: #d72a54; -fx-font-family: Georgia; -fx-font-size: 13;" />
+                <Label layoutX="16.0" layoutY="93.0" text="Price" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 16;" />
+                <Label alignment="CENTER_RIGHT" layoutX="125.0" layoutY="86.0" prefWidth="88.0" text="\$700" style="-fx-text-fill: white; -fx-font-family: Georgia; -fx-font-size: 27;" />
+                <Button focusTraversable="false" layoutX="15.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="More" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 20; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+                <Button focusTraversable="false" layoutX="122.0" layoutY="173.0" prefHeight="37.0" prefWidth="92.0" text="Rent" style="-fx-background-color: #ff3250; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-family: Georgia;" />
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.SVGPath?>
+
+<AnchorPane prefHeight="600.0" prefWidth="880.0"
+            style="-fx-background-color: #efeff1;"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <AnchorPane prefHeight="600.0" prefWidth="398.0" style="-fx-background-color: #06a8c6;">
+            <children>
+                <SVGPath content="M12 4 L28 4 L28 9 L25 9 L25 22 L38 46 C41 52 37 58 30 58 L10 58 C3 58 -1 52 2 46 L15 22 L15 9 L12 9 Z"
+                         fill="TRANSPARENT" layoutX="86.0" layoutY="35.0" scaleX="1.15" scaleY="1.15"
+                         stroke="#425c70" strokeWidth="2.5" />
+                <SVGPath content="M3 34 C8 25 12 42 17 32 C22 21 26 45 33 33"
+                         fill="TRANSPARENT" layoutX="88.0" layoutY="47.0" scaleX="1.15" scaleY="1.15"
+                         stroke="#425c70" strokeWidth="2.0" />
+                <Label layoutX="150.0" layoutY="39.0" text="BAL"
+                       style="-fx-text-fill: #425c70; -fx-font-size: 49; -fx-font-weight: bold;" />
+                <Label layoutX="97.0" layoutY="96.0" text="your smart laboratory"
+                       style="-fx-text-fill: #344f62; -fx-font-size: 17; -fx-font-weight: bold;" />
+
+                <ImageView fitHeight="282.0" fitWidth="275.0" layoutX="61.0" layoutY="201.0" preserveRatio="true">
+                    <image>
+                        <Image url="@images/login/doctor.png" />
+                    </image>
+                </ImageView>
+            </children>
+        </AnchorPane>
+
+        <Button focusTraversable="false" layoutX="832.0" layoutY="18.0" prefHeight="33.0" prefWidth="33.0" text="X"
+                style="-fx-background-color: #ef4d55; -fx-background-radius: 0; -fx-text-fill: white; -fx-font-size: 18; -fx-font-weight: bold;" />
+
+        <AnchorPane layoutX="446.0" layoutY="220.0" prefHeight="53.0" prefWidth="382.0"
+                    style="-fx-background-color: transparent; -fx-border-color: #16aac5; -fx-border-width: 2;">
+            <children>
+                <Label alignment="CENTER" prefHeight="49.0" prefWidth="59.0" text="♟"
+                       style="-fx-text-fill: #13a9c4; -fx-font-size: 29;" />
+                <Line endY="49.0" layoutX="59.0" stroke="#16aac5" strokeWidth="2.0" />
+                <TextField layoutX="61.0" layoutY="2.0" prefHeight="47.0" prefWidth="317.0" promptText="Username"
+                           style="-fx-background-color: transparent; -fx-text-fill: #777777; -fx-prompt-text-fill: #b9b9b9; -fx-font-size: 17; -fx-padding: 0 12 0 12; -fx-border-color: transparent;" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="446.0" layoutY="302.0" prefHeight="53.0" prefWidth="382.0"
+                    style="-fx-background-color: transparent; -fx-border-color: #16aac5; -fx-border-width: 2;">
+            <children>
+                <Label alignment="CENTER" prefHeight="49.0" prefWidth="59.0" text="⚿"
+                       style="-fx-text-fill: #13a9c4; -fx-font-size: 31; -fx-rotate: -35;" />
+                <Line endY="49.0" layoutX="59.0" stroke="#16aac5" strokeWidth="2.0" />
+                <PasswordField layoutX="61.0" layoutY="2.0" prefHeight="47.0" prefWidth="267.0" promptText="Password"
+                               style="-fx-background-color: transparent; -fx-text-fill: #777777; -fx-prompt-text-fill: #b9b9b9; -fx-font-size: 17; -fx-padding: 0 12 0 12; -fx-border-color: transparent;" />
+                <Label alignment="CENTER" layoutX="328.0" prefHeight="49.0" prefWidth="49.0" text="◉"
+                       style="-fx-text-fill: #16aac5; -fx-font-size: 24;" />
+            </children>
+        </AnchorPane>
+
+        <Button focusTraversable="false" layoutX="446.0" layoutY="383.0" prefHeight="50.0" prefWidth="382.0" text="Login"
+                style="-fx-background-color: #08a7c5; -fx-background-radius: 0; -fx-text-fill: white; -fx-font-size: 24;" />
+        <Label alignment="CENTER" layoutX="548.0" layoutY="457.0" prefWidth="180.0" text="Forget Password?"
+               style="-fx-text-fill: #16a5be; -fx-font-size: 13;" />
+    </children>
+</AnchorPane>

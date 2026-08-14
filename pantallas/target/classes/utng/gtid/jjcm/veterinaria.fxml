@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.SVGPath?>
+
+<AnchorPane prefHeight="806.0" prefWidth="1232.0"
+            style="-fx-background-color: #cbd4df;"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <AnchorPane prefHeight="806.0" prefWidth="368.0" style="-fx-background-color: #273444;">
+            <children>
+                <Circle centerX="116.0" centerY="62.0" fill="WHITE" radius="29.0" />
+                <Label alignment="CENTER" layoutX="88.0" layoutY="33.0" prefHeight="58.0" prefWidth="58.0" text="♣"
+                       style="-fx-text-fill: #273444; -fx-font-size: 29; -fx-rotate: 180;" />
+                <Label layoutX="174.0" layoutY="48.0" text="CAT CLOUD"
+                       style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;" />
+
+                <Circle centerX="100.0" centerY="268.0" fill="#7f8a98" radius="7.0" />
+                <Label layoutX="126.0" layoutY="255.0" text="Human Profile" style="-fx-text-fill: #687482; -fx-font-size: 17;" />
+                <Circle centerX="100.0" centerY="337.0" fill="TRANSPARENT" radius="9.0" stroke="#e8edf2" strokeWidth="3.0" />
+                <Label layoutX="126.0" layoutY="324.0" text="Cat Basics" style="-fx-text-fill: #edf0f3; -fx-font-size: 17;" />
+                <Circle centerX="100.0" centerY="406.0" fill="#7f8a98" radius="7.0" />
+                <Label layoutX="126.0" layoutY="393.0" text="Cat details" style="-fx-text-fill: #687482; -fx-font-size: 17;" />
+                <Circle centerX="100.0" centerY="475.0" fill="#7f8a98" radius="7.0" />
+                <Label layoutX="126.0" layoutY="462.0" text="Confirm" style="-fx-text-fill: #687482; -fx-font-size: 17;" />
+
+                <Label alignment="CENTER" layoutX="107.0" layoutY="650.0" prefHeight="140.0" prefWidth="150.0" text="🐈"
+                       style="-fx-font-size: 106;" />
+            </children>
+        </AnchorPane>
+
+        <Label alignment="CENTER" layoutX="431.0" layoutY="31.0" prefWidth="700.0" text="Hi, We love cats!"
+               style="-fx-text-fill: #223043; -fx-font-size: 48;" />
+        <Label alignment="CENTER" layoutX="407.0" layoutY="104.0" prefWidth="780.0" text="Give us the basics about your cat"
+               style="-fx-text-fill: #223043; -fx-font-size: 46;" />
+
+        <Label layoutX="465.0" layoutY="199.0" text="Name" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <TextField layoutX="465.0" layoutY="224.0" prefHeight="50.0" prefWidth="310.0" promptText="Cat's name"
+                   style="-fx-background-color: #f6f4f5; -fx-background-radius: 4; -fx-border-color: #bfc4ca; -fx-border-radius: 4; -fx-prompt-text-fill: #b9b9bd; -fx-font-size: 14;" />
+
+        <Circle centerX="879.0" centerY="235.0" fill="#f6f6f6" radius="34.0" />
+        <SVGPath content="M4 8 H13 L17 3 H29 L33 8 H42 V34 H4 Z M23 12 A8 8 0 1 0 23 28 A8 8 0 1 0 23 12"
+                 fill="#667386" layoutX="856.0" layoutY="217.0" scaleX="0.78" scaleY="0.78" />
+        <Label layoutX="935.0" layoutY="222.0" text="Upload Photo" style="-fx-text-fill: #485468; -fx-font-size: 17;" />
+
+        <Label layoutX="465.0" layoutY="306.0" text="Breed" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <TextField layoutX="465.0" layoutY="330.0" prefHeight="50.0" prefWidth="310.0" promptText="Cat's breed"
+                   style="-fx-background-color: #f6f4f5; -fx-background-radius: 4; -fx-border-color: #bfc4ca; -fx-border-radius: 4; -fx-prompt-text-fill: #b9b9bd; -fx-font-size: 14;" />
+        <Label layoutX="824.0" layoutY="306.0" text="Birthday" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <TextField layoutX="824.0" layoutY="330.0" prefHeight="50.0" prefWidth="309.0" promptText="DD/MM/YYYY"
+                   style="-fx-background-color: #f6f4f5; -fx-background-radius: 4; -fx-border-color: #bfc4ca; -fx-border-radius: 4; -fx-prompt-text-fill: #b9b9bd; -fx-font-size: 14;" />
+
+        <Label layoutX="465.0" layoutY="414.0" text="Gender" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <AnchorPane layoutX="465.0" layoutY="437.0" prefHeight="50.0" prefWidth="310.0" style="-fx-background-color: #f6f4f5; -fx-background-radius: 4;">
+            <children>
+                <Button focusTraversable="false" layoutX="15.0" layoutY="5.0" prefHeight="40.0" prefWidth="134.0" text="Male"
+                        style="-fx-background-color: #a7b7ca; -fx-background-radius: 4; -fx-text-fill: #303946; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" layoutX="155.0" layoutY="5.0" prefHeight="40.0" prefWidth="145.0" text="Female"
+                        style="-fx-background-color: transparent; -fx-text-fill: #303946; -fx-font-size: 17; -fx-font-weight: bold;" />
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="824.0" layoutY="414.0" text="Spayed or Neutered" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <AnchorPane layoutX="824.0" layoutY="437.0" prefHeight="50.0" prefWidth="310.0" style="-fx-background-color: #f6f4f5; -fx-background-radius: 4;">
+            <children>
+                <Button focusTraversable="false" layoutX="15.0" layoutY="5.0" prefHeight="40.0" prefWidth="134.0" text="No"
+                        style="-fx-background-color: #a7b7ca; -fx-background-radius: 4; -fx-text-fill: #303946; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" layoutX="155.0" layoutY="5.0" prefHeight="40.0" prefWidth="145.0" text="Yes"
+                        style="-fx-background-color: transparent; -fx-text-fill: #303946; -fx-font-size: 17; -fx-font-weight: bold;" />
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="461.0" layoutY="526.0" text="Weight" style="-fx-text-fill: #354153; -fx-font-size: 16;" />
+        <AnchorPane layoutX="461.0" layoutY="549.0" prefHeight="50.0" prefWidth="678.0" style="-fx-background-color: #f6f4f5; -fx-background-radius: 4;">
+            <children>
+                <Button focusTraversable="false" layoutX="51.0" layoutY="5.0" prefHeight="40.0" prefWidth="133.0" text="0-25 lbs"
+                        style="-fx-background-color: #a7b7ca; -fx-background-radius: 4; -fx-text-fill: #303946; -fx-font-size: 16; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" layoutX="184.0" layoutY="5.0" prefHeight="40.0" prefWidth="152.0" text="25 - 50 lbs"
+                        style="-fx-background-color: transparent; -fx-text-fill: #303946; -fx-font-size: 16; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" layoutX="336.0" layoutY="5.0" prefHeight="40.0" prefWidth="163.0" text="50 - 100 lbs"
+                        style="-fx-background-color: transparent; -fx-text-fill: #303946; -fx-font-size: 16; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" layoutX="499.0" layoutY="5.0" prefHeight="40.0" prefWidth="170.0" text="100+ lbs"
+                        style="-fx-background-color: transparent; -fx-text-fill: #303946; -fx-font-size: 16; -fx-font-weight: bold;" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="368.0" layoutY="725.0" prefHeight="81.0" prefWidth="864.0" style="-fx-background-color: #f7f6f7;">
+            <children>
+                <Button focusTraversable="false" layoutX="168.0" layoutY="22.0" prefHeight="44.0" prefWidth="115.0" text="Back"
+                        style="-fx-background-color: #273444; -fx-background-radius: 23; -fx-text-fill: white; -fx-font-size: 15;" />
+                <Button focusTraversable="false" layoutX="582.0" layoutY="22.0" prefHeight="44.0" prefWidth="115.0" text="Next"
+                        style="-fx-background-color: transparent; -fx-background-radius: 23; -fx-border-color: #45505c; -fx-border-radius: 23; -fx-text-fill: #45505c; -fx-font-size: 15;" />
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

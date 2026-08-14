@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="537.0" prefWidth="900.0"
+            style="-fx-background-color: #3a5877;"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ImageView fitHeight="537.0" fitWidth="900.0" preserveRatio="false">
+            <image>
+                <Image url="@images/clima/clouds.png" />
+            </image>
+        </ImageView>
+        <AnchorPane layoutY="330.0" prefHeight="207.0" prefWidth="900.0"
+                    style="-fx-background-color: rgba(43,75,106,0.88);" />
+
+        <Label layoutX="32.0" layoutY="47.0" text="10:09"
+               style="-fx-text-fill: #f0f1f4; -fx-font-size: 64; -fx-font-weight: 300;" />
+        <Label layoutX="198.0" layoutY="117.0" text="PM"
+               style="-fx-text-fill: #e6ebf1; -fx-font-size: 16;" />
+        <Label layoutX="33.0" layoutY="157.0" text="Monday, 28 December 2020"
+               style="-fx-text-fill: #eff2f6; -fx-font-size: 20;" />
+
+        <Label alignment="CENTER_RIGHT" layoutX="650.0" layoutY="101.0" prefWidth="215.0" text="Al-Mina, North"
+               style="-fx-text-fill: #edf0f4; -fx-font-size: 24; -fx-font-weight: bold;" />
+        <Label alignment="CENTER_RIGHT" layoutX="650.0" layoutY="145.0" prefWidth="215.0" text="Tripoli - Lebanon"
+               style="-fx-text-fill: #edf0f4; -fx-font-size: 20;" />
+
+        <Label alignment="CENTER" layoutX="110.0" layoutY="368.0" prefHeight="27.0" prefWidth="73.0" text="TODAY"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+        <Label alignment="CENTER" layoutX="252.0" layoutY="348.0" prefHeight="28.0" prefWidth="74.0" text="TUE"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+        <Label alignment="CENTER" layoutX="383.0" layoutY="348.0" prefHeight="28.0" prefWidth="74.0" text="WED"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+        <Label alignment="CENTER" layoutX="512.0" layoutY="348.0" prefHeight="28.0" prefWidth="74.0" text="THU"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+        <Label alignment="CENTER" layoutX="642.0" layoutY="348.0" prefHeight="28.0" prefWidth="74.0" text="FRI"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+        <Label alignment="CENTER" layoutX="771.0" layoutY="348.0" prefHeight="28.0" prefWidth="74.0" text="SAT"
+               style="-fx-background-color: #4f7eae; -fx-background-radius: 15; -fx-text-fill: #dfe8f1; -fx-font-size: 11;" />
+
+        <Label alignment="CENTER" layoutX="17.0" layoutY="395.0" prefHeight="78.0" prefWidth="68.0" text="☀"
+               style="-fx-text-fill: #ffb41f; -fx-font-size: 67;" />
+        <Label alignment="CENTER" layoutX="99.0" layoutY="423.0" prefWidth="92.0" text="12°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 48; -fx-font-weight: 300;" />
+
+        <Label alignment="CENTER" layoutX="253.0" layoutY="385.0" prefHeight="85.0" prefWidth="74.0" text="☀"
+               style="-fx-text-fill: #ffaf16; -fx-font-size: 70;" />
+        <Label alignment="CENTER" layoutX="250.0" layoutY="480.0" prefWidth="82.0" text="13°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 34; -fx-font-weight: 300;" />
+
+        <Label alignment="CENTER" layoutX="377.0" layoutY="381.0" prefHeight="72.0" prefWidth="70.0" text="☀"
+               style="-fx-text-fill: #ffb21c; -fx-font-size: 49;" />
+        <Label alignment="CENTER" layoutX="386.0" layoutY="400.0" prefHeight="70.0" prefWidth="72.0" text="☁"
+               style="-fx-text-fill: #b7cee8; -fx-font-size: 63;" />
+        <Label alignment="CENTER" layoutX="379.0" layoutY="480.0" prefWidth="82.0" text="12°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 34; -fx-font-weight: 300;" />
+
+        <Label alignment="CENTER" layoutX="510.0" layoutY="392.0" prefHeight="78.0" prefWidth="78.0" text="☁"
+               style="-fx-text-fill: #b7cee8; -fx-font-size: 68;" />
+        <Label alignment="CENTER" layoutX="508.0" layoutY="480.0" prefWidth="82.0" text="10°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 34; -fx-font-weight: 300;" />
+
+        <Label alignment="CENTER" layoutX="640.0" layoutY="379.0" prefHeight="78.0" prefWidth="78.0" text="☁"
+               style="-fx-text-fill: #b7cee8; -fx-font-size: 68;" />
+        <Label alignment="CENTER" layoutX="643.0" layoutY="436.0" prefWidth="72.0" text="● ● ●"
+               style="-fx-text-fill: #1994d2; -fx-font-size: 13; -fx-rotate: -13;" />
+        <Label alignment="CENTER" layoutX="638.0" layoutY="480.0" prefWidth="82.0" text="7°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 34; -fx-font-weight: 300;" />
+
+        <Label alignment="CENTER" layoutX="770.0" layoutY="383.0" prefHeight="82.0" prefWidth="78.0" text="❄"
+               style="-fx-text-fill: #82aef9; -fx-font-size: 61;" />
+        <Label alignment="CENTER" layoutX="768.0" layoutY="480.0" prefWidth="82.0" text="-1°"
+               style="-fx-text-fill: #f4f5f7; -fx-font-size: 34; -fx-font-weight: 300;" />
+    </children>
+</AnchorPane>

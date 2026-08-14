@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.shape.SVGPath?>
+
+<AnchorPane prefHeight="830.0" prefWidth="1300.0"
+            style="-fx-background-color: linear-gradient(to right, #172b3f, #30353a, #514738);"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <AnchorPane layoutX="575.0" layoutY="105.0" prefHeight="150.0" prefWidth="150.0"
+                    style="-fx-background-color: #f3f3f3; -fx-border-color: white; -fx-border-width: 2;">
+            <children>
+                <Circle centerX="75.0" centerY="58.0" fill="#92a9c8" radius="36.0" />
+                <SVGPath content="M10 90 C20 62 43 51 65 51 C87 51 110 62 120 90 Z"
+                         fill="#92a9c8" layoutX="10.0" layoutY="50.0" />
+            </children>
+        </AnchorPane>
+        <Label alignment="CENTER" layoutX="500.0" layoutY="264.0" prefWidth="300.0" text="Username"
+               style="-fx-text-fill: white; -fx-font-size: 38; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, black, 3, 0.4, 0, 2);" />
+        <Label alignment="CENTER" layoutX="550.0" layoutY="310.0" prefWidth="200.0" text="mobile"
+               style="-fx-text-fill: #d5d5d5; -fx-font-size: 16; -fx-effect: dropshadow(gaussian, black, 2, 0.3, 0, 1);" />
+
+        <Label alignment="CENTER" layoutX="461.0" layoutY="493.0" prefHeight="44.0" prefWidth="70.0" text="◷"
+               style="-fx-text-fill: white; -fx-font-size: 38;" />
+        <Label alignment="CENTER" layoutX="428.0" layoutY="537.0" prefWidth="136.0" text="Remind me"
+               style="-fx-text-fill: #e8e8e8; -fx-font-size: 15;" />
+        <SVGPath content="M3 3 H37 C43 3 47 7 47 13 V22 C47 28 43 32 37 32 H22 L12 39 L14 32 H3 C-3 32 -7 28 -7 22 V13 C-7 7 -3 3 3 3 Z"
+                 fill="WHITE" layoutX="786.0" layoutY="506.0" scaleX="0.66" scaleY="0.66" />
+        <Label alignment="CENTER" layoutX="740.0" layoutY="537.0" prefWidth="136.0" text="message"
+               style="-fx-text-fill: #e8e8e8; -fx-font-size: 15;" />
+
+        <Circle centerX="500.0" centerY="674.0" fill="#ff4a3e" radius="36.0"
+                style="-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.38), 7, 0, 0, 4);" />
+        <Label alignment="CENTER" layoutX="464.0" layoutY="638.0" prefHeight="72.0" prefWidth="72.0" text="☎"
+               style="-fx-text-fill: white; -fx-font-size: 37; -fx-rotate: 135;" />
+        <Label alignment="CENTER" layoutX="435.0" layoutY="716.0" prefWidth="130.0" text="Decline"
+               style="-fx-text-fill: #eeeeee; -fx-font-size: 15;" />
+
+        <Circle centerX="800.0" centerY="674.0" fill="#38b76b" radius="36.0"
+                style="-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.38), 7, 0, 0, 4);" />
+        <Label alignment="CENTER" layoutX="764.0" layoutY="638.0" prefHeight="72.0" prefWidth="72.0" text="☎"
+               style="-fx-text-fill: white; -fx-font-size: 37; -fx-rotate: -45;" />
+        <Label alignment="CENTER" layoutX="735.0" layoutY="716.0" prefWidth="130.0" text="Accept"
+               style="-fx-text-fill: #eeeeee; -fx-font-size: 15;" />
+    </children>
+</AnchorPane>

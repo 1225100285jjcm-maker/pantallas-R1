@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane prefHeight="837.0" prefWidth="667.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #484848, #2e2e2e);"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <AnchorPane layoutX="80.0" layoutY="37.0" prefHeight="782.0" prefWidth="510.0"
+                    style="-fx-background-color: #f8f7f8; -fx-border-color: #e4e2e4; -fx-border-width: 1;">
+            <children>
+                <Circle centerX="472.0" centerY="49.0" fill="TRANSPARENT" radius="13.0" stroke="#8d8d8d" strokeWidth="2.0" />
+                <Label alignment="CENTER" layoutX="459.0" layoutY="36.0" prefHeight="26.0" prefWidth="26.0" text="?"
+                       style="-fx-text-fill: #777777; -fx-font-size: 17; -fx-font-weight: bold;" />
+
+                <Label alignment="CENTER" layoutX="50.0" layoutY="98.0" prefWidth="410.0" text="Sign up for TikTok"
+                       style="-fx-text-fill: #202020; -fx-font-size: 23; -fx-font-weight: bold;" />
+                <Label alignment="CENTER" layoutX="42.0" layoutY="151.0" prefWidth="426.0"
+                       text="Create a profile, follow other accounts, make your"
+                       style="-fx-text-fill: #b1afb1; -fx-font-size: 16;" />
+                <Label alignment="CENTER" layoutX="42.0" layoutY="177.0" prefWidth="426.0"
+                       text="own videos, and more"
+                       style="-fx-text-fill: #b1afb1; -fx-font-size: 16;" />
+
+                <Button alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="234.0" prefHeight="50.0" prefWidth="410.0" text="Use phone or email"
+                        style="-fx-background-color: transparent; -fx-border-color: #c4c2c4; -fx-border-width: 1.5; -fx-text-fill: #252525; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Label alignment="CENTER" layoutX="61.0" layoutY="244.0" prefHeight="30.0" prefWidth="50.0" text="♙"
+                       style="-fx-text-fill: #555555; -fx-font-size: 25;" />
+
+                <Button alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="304.0" prefHeight="50.0" prefWidth="410.0" text="Continue with Facebook"
+                        style="-fx-background-color: transparent; -fx-border-color: #c4c2c4; -fx-border-width: 1.5; -fx-text-fill: #252525; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Circle centerX="76.0" centerY="329.0" fill="#2386cf" radius="13.0" />
+                <Label alignment="CENTER" layoutX="63.0" layoutY="316.0" prefHeight="26.0" prefWidth="26.0" text="f"
+                       style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;" />
+
+                <Button alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="374.0" prefHeight="50.0" prefWidth="410.0" text="Continue with Google"
+                        style="-fx-background-color: transparent; -fx-border-color: #c4c2c4; -fx-border-width: 1.5; -fx-text-fill: #252525; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Label alignment="CENTER" layoutX="60.0" layoutY="383.0" prefHeight="32.0" prefWidth="34.0" text="G"
+                       style="-fx-text-fill: #2284d0; -fx-font-size: 25; -fx-font-weight: bold;" />
+
+                <Button alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="444.0" prefHeight="50.0" prefWidth="410.0" text="Login with previous device"
+                        style="-fx-background-color: transparent; -fx-border-color: #c4c2c4; -fx-border-width: 1.5; -fx-text-fill: #252525; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Label alignment="CENTER" layoutX="60.0" layoutY="453.0" prefHeight="32.0" prefWidth="34.0" text="▯"
+                       style="-fx-text-fill: #686868; -fx-font-size: 27;" />
+
+                <Button alignment="CENTER" focusTraversable="false" layoutX="50.0" layoutY="514.0" prefHeight="50.0" prefWidth="410.0" text="Continue with Twitter"
+                        style="-fx-background-color: transparent; -fx-border-color: #c4c2c4; -fx-border-width: 1.5; -fx-text-fill: #252525; -fx-font-size: 17; -fx-font-weight: bold;" />
+                <Label alignment="CENTER" layoutX="60.0" layoutY="523.0" prefHeight="32.0" prefWidth="34.0" text="♥"
+                       style="-fx-text-fill: #1da1da; -fx-font-size: 22; -fx-rotate: -18;" />
+
+                <Label alignment="CENTER" layoutX="30.0" layoutY="580.0" prefWidth="450.0"
+                       text="By continuing, you agree to TikTok's term of use and confirm that you"
+                       style="-fx-text-fill: #bbb9bb; -fx-font-size: 13;" />
+                <Label alignment="CENTER" layoutX="30.0" layoutY="600.0" prefWidth="450.0"
+                       text="have read TikTok's privacy policy."
+                       style="-fx-text-fill: #bbb9bb; -fx-font-size: 13;" />
+
+                <Label alignment="CENTER_RIGHT" layoutX="94.0" layoutY="648.0" prefWidth="225.0" text="Already have an account?"
+                       style="-fx-text-fill: #555555; -fx-font-size: 16;" />
+                <Label layoutX="329.0" layoutY="648.0" text="Login"
+                       style="-fx-text-fill: #e95776; -fx-font-size: 16; -fx-font-weight: bold;" />
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane fx:id="rootPane" prefHeight="760.0" prefWidth="1220.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #5a244e 0%, #3c3f72 52%, #075d8c 100%); -fx-font-family: 'Segoe UI';"
+            xmlns="http://javafx.com/javafx/13.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="utng.gtid.jjcm.PrimaryController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="150.0" spacing="25.0"
+              style="-fx-background-color: rgba(16, 20, 51, 0.07);">
+            <padding>
+                <Insets left="44.0" right="80.0" top="20.0" />
+            </padding>
+
+            <HBox alignment="CENTER_LEFT" prefWidth="345.0" spacing="8.0">
+                <Label text="M"
+                       style="-fx-text-fill: white; -fx-font-family: 'Arial Black'; -fx-font-size: 47px; -fx-font-weight: 900; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.28), 2, 0, 1, 2);" />
+                <VBox alignment="CENTER_LEFT" spacing="-3.0">
+                    <Label text="Mahmoud" style="-fx-text-fill: #f4f1f5; -fx-font-size: 16px;" />
+                    <Label text="Hamwi" style="-fx-text-fill: #f4f1f5; -fx-font-size: 16px;" />
+                </VBox>
+            </HBox>
+
+            <StackPane alignment="CENTER_LEFT" prefHeight="42.0" prefWidth="330.0">
+                <TextField fx:id="searchField" onAction="#search" prefHeight="42.0" prefWidth="330.0"
+                           promptText="Search for Songs, Artists, Lyrics..."
+                           style="-fx-background-color: rgba(214, 215, 231, 0.48); -fx-background-radius: 23px; -fx-border-color: rgba(255, 255, 255, 0.10); -fx-border-radius: 23px; -fx-text-fill: white; -fx-prompt-text-fill: rgba(238, 238, 244, 0.58); -fx-font-size: 13px; -fx-padding: 0 20 0 58; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;" />
+                <SVGPath content="M9 2 A7 7 0 1 0 9 16 A7 7 0 1 0 9 2 M14 14 L20 20"
+                         mouseTransparent="true"
+                         style="-fx-fill: transparent; -fx-stroke: rgba(255, 255, 255, 0.78); -fx-stroke-width: 1.5; -fx-translate-x: 22px; -fx-scale-x: 0.85; -fx-scale-y: 0.85;" />
+            </StackPane>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane>
+            <HBox alignment="CENTER" spacing="48.0">
+                <padding>
+                    <Insets bottom="48.0" left="205.0" right="92.0" top="25.0" />
+                </padding>
+
+                <StackPane minHeight="250.0" minWidth="250.0" prefHeight="250.0" prefWidth="250.0"
+                           style="-fx-background-color: rgba(255, 255, 255, 0.10); -fx-border-color: rgba(255, 255, 255, 0.50); -fx-border-width: 1px; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.30), 13, 0.15, 0, 4);">
+                    <ImageView fitHeight="246.0" fitWidth="246.0" pickOnBounds="true" preserveRatio="false">
+                        <image>
+                            <Image url="@images/artist-portrait.png" />
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <VBox maxWidth="450.0" prefWidth="450.0" spacing="8.0">
+                    <HBox alignment="BASELINE_LEFT" spacing="18.0">
+                        <Label fx:id="artistLabel" text="Selena Gomez"
+                               style="-fx-text-fill: white; -fx-font-family: 'Arial Narrow'; -fx-font-size: 34px; -fx-font-weight: 700;" />
+                        <Label text="15 Songs"
+                               style="-fx-text-fill: rgba(244, 244, 247, 0.72); -fx-font-size: 16px;" />
+                    </HBox>
+
+                    <Button fx:id="song1Button" maxWidth="1.7976931348623157E308" onAction="#selectSong1"
+                            prefHeight="56.0"
+                            style="-fx-background-color: rgba(27, 38, 83, 0.28); -fx-background-radius: 10px; -fx-border-color: #d92fc8; -fx-border-radius: 10px; -fx-border-width: 2.5px; -fx-padding: 0 16 0 20; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(214, 42, 199, 0.32), 5, 0.1, 0, 0); -fx-focus-color: transparent; -fx-faint-focus-color: transparent;">
+                        <graphic>
+                            <HBox alignment="CENTER_LEFT" prefWidth="410.0" spacing="15.0">
+                                <SVGPath content="M0 0 L0 16 L13 8 Z"
+                                         style="-fx-fill: #e83cce; -fx-scale-x: 0.85; -fx-scale-y: 0.85;" />
+                                <Label text="It's Aint Me"
+                                       style="-fx-text-fill: rgba(244, 239, 247, 0.70); -fx-font-size: 17px;" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="03:40"
+                                       style="-fx-text-fill: rgba(244, 239, 247, 0.70); -fx-font-size: 17px;" />
+                            </HBox>
+                        </graphic>
+                    </Button>
+
+                    <Button fx:id="song2Button" maxWidth="1.7976931348623157E308" onAction="#selectSong2"
+                            prefHeight="56.0"
+                            style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: transparent; -fx-border-radius: 10px; -fx-border-width: 2.5px; -fx-padding: 0 16 0 20; -fx-cursor: hand; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;">
+                        <graphic>
+                            <HBox alignment="CENTER_LEFT" prefWidth="410.0" spacing="20.0">
+                                <Label minWidth="20.0" text="2" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Label text="Look At Her Now" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="02:42" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                            </HBox>
+                        </graphic>
+                    </Button>
+
+                    <Button fx:id="song3Button" maxWidth="1.7976931348623157E308" onAction="#selectSong3"
+                            prefHeight="56.0"
+                            style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: transparent; -fx-border-radius: 10px; -fx-border-width: 2.5px; -fx-padding: 0 16 0 20; -fx-cursor: hand; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;">
+                        <graphic>
+                            <HBox alignment="CENTER_LEFT" prefWidth="410.0" spacing="20.0">
+                                <Label minWidth="20.0" text="3" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Label text="Back To You" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="03:30" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                            </HBox>
+                        </graphic>
+                    </Button>
+
+                    <Button fx:id="song4Button" maxWidth="1.7976931348623157E308" onAction="#selectSong4"
+                            prefHeight="56.0"
+                            style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: transparent; -fx-border-radius: 10px; -fx-border-width: 2.5px; -fx-padding: 0 16 0 20; -fx-cursor: hand; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;">
+                        <graphic>
+                            <HBox alignment="CENTER_LEFT" prefWidth="410.0" spacing="20.0">
+                                <Label minWidth="20.0" text="4" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Label maxWidth="245.0" text="The Heart Wants What It Wants" textOverrun="ELLIPSIS"
+                                       style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="03:47" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                            </HBox>
+                        </graphic>
+                    </Button>
+
+                    <Button fx:id="song5Button" maxWidth="1.7976931348623157E308" onAction="#selectSong5"
+                            prefHeight="56.0"
+                            style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: transparent; -fx-border-radius: 10px; -fx-border-width: 2.5px; -fx-padding: 0 16 0 20; -fx-cursor: hand; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;">
+                        <graphic>
+                            <HBox alignment="CENTER_LEFT" prefWidth="410.0" spacing="20.0">
+                                <Label minWidth="20.0" text="5" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Label text="Wolves" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="03:18" style="-fx-text-fill: rgba(224, 224, 232, 0.62); -fx-font-size: 17px;" />
+                            </HBox>
+                        </graphic>
+                    </Button>
+
+                    <HBox alignment="CENTER" spacing="14.0">
+                        <Region prefHeight="1.0" prefWidth="115.0" style="-fx-background-color: rgba(255, 255, 255, 0.70);" />
+                        <Button onAction="#showMore" text="More"
+                                style="-fx-background-color: transparent; -fx-text-fill: rgba(244, 244, 247, 0.72); -fx-font-size: 17px; -fx-font-weight: bold; -fx-cursor: hand;" />
+                        <Region prefHeight="1.0" prefWidth="115.0" style="-fx-background-color: rgba(255, 255, 255, 0.70);" />
+                    </HBox>
+                </VBox>
+            </HBox>
+
+            <VBox alignment="CENTER" maxHeight="305.0" maxWidth="58.0" prefHeight="305.0" prefWidth="58.0"
+                  spacing="9.0" StackPane.alignment="CENTER_LEFT"
+                  style="-fx-background-color: #ff6258; -fx-background-radius: 0 30px 30px 0; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 10, 0.1, 2, 3); -fx-padding: 16 0 16 0;">
+                <Button onAction="#goHome" prefHeight="47.0" prefWidth="58.0"
+                        style="-fx-background-color: transparent; -fx-background-radius: 22px; -fx-cursor: hand;">
+                    <graphic>
+                        <SVGPath content="M2 10 L12 1 L22 10 L22 23 L15 23 L15 15 L9 15 L9 23 L2 23 Z"
+                                 style="-fx-fill: white; -fx-scale-x: 0.86; -fx-scale-y: 0.86;" />
+                    </graphic>
+                </Button>
+                <Button onAction="#showMusic" prefHeight="47.0" prefWidth="58.0"
+                        style="-fx-background-color: rgba(255, 255, 255, 0.14); -fx-background-radius: 22px; -fx-cursor: hand;">
+                    <graphic>
+                        <SVGPath content="M8 3 L22 0 L22 16 C22 20 18 23 14 21 C11 19 13 15 17 15 L19 15 L19 6 L11 8 L11 19 C11 23 7 26 3 24 C0 22 2 18 6 18 L8 18 Z"
+                                 style="-fx-fill: white; -fx-scale-x: 0.86; -fx-scale-y: 0.86;" />
+                    </graphic>
+                </Button>
+                <Button onAction="#showPlaylist" prefHeight="47.0" prefWidth="58.0"
+                        style="-fx-background-color: transparent; -fx-background-radius: 22px; -fx-cursor: hand;">
+                    <graphic>
+                        <SVGPath content="M2 3 L16 3 L16 6 L2 6 Z M2 10 L16 10 L16 13 L2 13 Z M2 17 L12 17 L12 20 L2 20 Z M18 9 L24 13 L18 17 Z"
+                                 style="-fx-fill: white; -fx-scale-x: 0.86; -fx-scale-y: 0.86;" />
+                    </graphic>
+                </Button>
+                <Button onAction="#signOut" prefHeight="47.0" prefWidth="58.0"
+                        style="-fx-background-color: transparent; -fx-background-radius: 22px; -fx-cursor: hand;">
+                    <graphic>
+                        <SVGPath content="M2 2 L14 2 L14 6 L7 6 L7 20 L14 20 L14 24 L2 24 Z M12 11 L20 11 L17 8 L20 8 L25 13 L20 18 L17 18 L20 15 L12 15 Z"
+                                 style="-fx-fill: white; -fx-scale-x: 0.86; -fx-scale-y: 0.86;" />
+                    </graphic>
+                </Button>
+            </VBox>
+        </StackPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" prefHeight="72.0" spacing="12.0"
+              style="-fx-background-color: linear-gradient(to right, #152e50 0%, #172b51 45%, #52204f 100%); -fx-border-color: rgba(255, 255, 255, 0.04) transparent transparent transparent;">
+            <padding>
+                <Insets left="62.0" right="52.0" />
+            </padding>
+
+            <Button onAction="#previousTrack" text="◀◀"
+                    style="-fx-background-color: transparent; -fx-text-fill: #39ddd8; -fx-font-size: 20px; -fx-font-weight: 900; -fx-cursor: hand; -fx-padding: 4px;" />
+            <Button fx:id="playPauseButton" onAction="#togglePlayback" text="Ⅱ"
+                    style="-fx-background-color: transparent; -fx-text-fill: #39ddd8; -fx-border-color: #39ddd8; -fx-border-radius: 50%; -fx-border-width: 2.5px; -fx-background-radius: 50%; -fx-font-size: 15px; -fx-font-weight: bold; -fx-min-width: 36px; -fx-min-height: 36px; -fx-max-width: 36px; -fx-max-height: 36px; -fx-cursor: hand;" />
+            <Button onAction="#nextTrack" text="▶▶"
+                    style="-fx-background-color: transparent; -fx-text-fill: #39ddd8; -fx-font-size: 20px; -fx-font-weight: 900; -fx-cursor: hand; -fx-padding: 4px;" />
+
+            <Label fx:id="currentTimeLabel" minWidth="48.0" text="01:40"
+                   style="-fx-text-fill: rgba(239, 239, 244, 0.80); -fx-font-size: 13px; -fx-alignment: center;" />
+            <Slider fx:id="progressSlider" blockIncrement="1.0" HBox.hgrow="ALWAYS" max="220.0" value="100.0"
+                    style="-fx-base: #39ddd8; -fx-accent: #39ddd8; -fx-control-inner-background: #39ddd8; -fx-focus-color: transparent; -fx-faint-focus-color: transparent;" />
+            <Label fx:id="totalTimeLabel" minWidth="48.0" text="03:40"
+                   style="-fx-text-fill: rgba(239, 239, 244, 0.80); -fx-font-size: 13px; -fx-alignment: center;" />
+
+            <Button fx:id="repeatButton" onAction="#toggleRepeat" text="↻"
+                    style="-fx-background-color: transparent; -fx-text-fill: #70fff8; -fx-font-size: 32px; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(57, 221, 216, 0.60), 6, 0.25, 0, 0);" />
+            <Button fx:id="shuffleButton" onAction="#toggleShuffle" text="⤨"
+                    style="-fx-background-color: transparent; -fx-text-fill: #39ddd8; -fx-font-size: 32px; -fx-cursor: hand;" />
+            <Button onAction="#showMixer" text="☷"
+                    style="-fx-background-color: transparent; -fx-text-fill: #39ddd8; -fx-font-size: 29px; -fx-rotate: 90; -fx-cursor: hand;" />
+        </HBox>
+    </bottom>
+</BorderPane>

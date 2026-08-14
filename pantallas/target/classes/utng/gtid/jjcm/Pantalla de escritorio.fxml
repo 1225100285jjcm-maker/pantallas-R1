@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.shape.SVGPath?>
+
+<AnchorPane prefHeight="810.0" prefWidth="1440.0"
+            xmlns="http://javafx.com/javafx/8.0.40"
+            xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ImageView fitHeight="810.0" fitWidth="1440.0" preserveRatio="false">
+            <image>
+                <Image url="@images/escritorio/mojave-wallpaper.png" />
+            </image>
+        </ImageView>
+
+        <AnchorPane prefHeight="32.0" prefWidth="1440.0"
+                    style="-fx-background-color: rgba(24, 25, 37, 0.94);">
+            <children>
+                <Label layoutX="13.0" layoutY="2.0" text="●"
+                       style="-fx-text-fill: white; -fx-font-size: 21; -fx-font-weight: bold;" />
+                <HBox alignment="CENTER_LEFT" layoutX="63.0" prefHeight="32.0" spacing="23.0">
+                    <children>
+                        <Label text="Finder" style="-fx-text-fill: white; -fx-font-size: 15; -fx-font-weight: bold;" />
+                        <Label text="File" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                        <Label text="Edit" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                        <Label text="View" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                        <Label text="Go" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                        <Label text="Window" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                        <Label text="Help" style="-fx-text-fill: #e7e7eb; -fx-font-size: 15;" />
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER_RIGHT" layoutX="1118.0" prefHeight="32.0" spacing="17.0">
+                    <children>
+                        <Label text="≋" style="-fx-text-fill: white; -fx-font-size: 23; -fx-rotate: 180;" />
+                        <StackPane prefHeight="15.0" prefWidth="29.0">
+                            <children>
+                                <Rectangle arcHeight="3.0" arcWidth="3.0" fill="TRANSPARENT" height="13.0" stroke="WHITE" width="25.0" />
+                                <Rectangle fill="WHITE" height="9.0" width="19.0" />
+                            </children>
+                        </StackPane>
+                        <Label text="Fri 02:30 PM" style="-fx-text-fill: white; -fx-font-size: 14;" />
+                        <Label text="⌕" style="-fx-text-fill: white; -fx-font-size: 28;" />
+                        <Circle fill="#7548a8" radius="10.0" stroke="#dddddd" />
+                        <Label text="☰" style="-fx-text-fill: white; -fx-font-size: 20;" />
+                    </children>
+                </HBox>
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="24.0" layoutY="58.0" prefHeight="93.0" prefWidth="100.0">
+            <children>
+                <SVGPath content="M4 15 L4 58 L78 58 L78 10 L38 10 L31 4 L4 4 Z" fill="#56b6e6" layoutX="6.0" layoutY="1.0" />
+                <Label alignment="CENTER" layoutY="66.0" prefWidth="95.0" text="New Folder"
+                       style="-fx-text-fill: white; -fx-font-size: 15; -fx-effect: dropshadow(gaussian, black, 2, 0.4, 0, 1);" />
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutX="24.0" layoutY="154.0" prefHeight="93.0" prefWidth="110.0">
+            <children>
+                <SVGPath content="M4 15 L4 58 L78 58 L78 10 L38 10 L31 4 L4 4 Z" fill="#56b6e6" layoutX="6.0" layoutY="1.0" />
+                <Label alignment="CENTER" layoutY="66.0" prefWidth="105.0" text="New Folder2"
+                       style="-fx-text-fill: white; -fx-font-size: 15; -fx-effect: dropshadow(gaussian, black, 2, 0.4, 0, 1);" />
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutX="190.0" layoutY="58.0" prefHeight="93.0" prefWidth="100.0">
+            <children>
+                <SVGPath content="M4 15 L4 58 L78 58 L78 10 L38 10 L31 4 L4 4 Z" fill="#56b6e6" layoutX="6.0" layoutY="1.0" />
+                <Label alignment="CENTER" layoutY="66.0" prefWidth="95.0" text="Work"
+                       style="-fx-text-fill: white; -fx-font-size: 15; -fx-effect: dropshadow(gaussian, black, 2, 0.4, 0, 1);" />
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutX="190.0" layoutY="154.0" prefHeight="94.0" prefWidth="100.0">
+            <children>
+                <ImageView fitHeight="48.0" fitWidth="83.0" layoutX="5.0" layoutY="4.0" preserveRatio="false">
+                    <image>
+                        <Image url="@images/escritorio/mojave-wallpaper.png" />
+                    </image>
+                </ImageView>
+                <Label alignment="CENTER" layoutY="58.0" prefWidth="95.0" text="Wallpaper"
+                       style="-fx-text-fill: white; -fx-font-size: 15; -fx-effect: dropshadow(gaussian, black, 2, 0.4, 0, 1);" />
+            </children>
+        </AnchorPane>
+
+        <HBox alignment="CENTER" layoutX="159.0" layoutY="736.0" prefHeight="68.0" prefWidth="1122.0" spacing="8.0"
+              style="-fx-background-color: rgba(102, 91, 87, 0.78); -fx-background-radius: 13; -fx-padding: 7 16 7 16;">
+            <children>
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="☺"
+                        style="-fx-background-color: linear-gradient(#d6edff, #58b7ef); -fx-background-radius: 7; -fx-text-fill: #152437; -fx-font-size: 30;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="✦"
+                        style="-fx-background-color: radial-gradient(center 50% 50%, radius 55%, #ea72ca, #622481, #162657); -fx-background-radius: 27; -fx-text-fill: white; -fx-font-size: 29;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="➤"
+                        style="-fx-background-color: linear-gradient(#6ad5ff, #1678d5); -fx-background-radius: 27; -fx-text-fill: white; -fx-font-size: 27; -fx-rotate: -45;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="✉"
+                        style="-fx-background-color: #f5f2ea; -fx-background-radius: 4; -fx-text-fill: #7d5c37; -fx-font-size: 26; -fx-rotate: -8;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="▤"
+                        style="-fx-background-color: #a8793f; -fx-background-radius: 4; -fx-text-fill: #67451f; -fx-font-size: 27; -fx-rotate: -5;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="31"
+                        style="-fx-background-color: white; -fx-background-radius: 4; -fx-text-fill: #555555; -fx-font-size: 21; -fx-rotate: -5;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="•••"
+                        style="-fx-background-color: linear-gradient(#55baff, #1681cf); -fx-background-radius: 27; -fx-text-fill: white; -fx-font-size: 19;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="▣"
+                        style="-fx-background-color: #35bd6a; -fx-background-radius: 11; -fx-text-fill: white; -fx-font-size: 29;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="✿"
+                        style="-fx-background-color: white; -fx-background-radius: 27; -fx-text-fill: #f06b65; -fx-font-size: 31;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="⌖"
+                        style="-fx-background-color: #e8e4db; -fx-background-radius: 4; -fx-text-fill: #55955c; -fx-font-size: 29; -fx-rotate: -6;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="A"
+                        style="-fx-background-color: #1688dc; -fx-background-radius: 27; -fx-text-fill: white; -fx-font-size: 28; -fx-font-weight: bold;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="54.0" text="⚙"
+                        style="-fx-background-color: #c6cbd0; -fx-background-radius: 5; -fx-text-fill: #3d4349; -fx-font-size: 29;" />
+                <Region prefHeight="55.0" prefWidth="1.0" style="-fx-background-color: rgba(235, 235, 235, 0.65);" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="67.0" text="⬇"
+                        style="-fx-background-color: linear-gradient(#5bb8e3, #2a79b6); -fx-background-radius: 4; -fx-text-fill: rgba(255,255,255,0.45); -fx-font-size: 25;" />
+                <Button focusTraversable="false" prefHeight="54.0" prefWidth="50.0" text="▱"
+                        style="-fx-background-color: linear-gradient(#eeeeee, #d9d9d9); -fx-background-radius: 5 5 13 13; -fx-text-fill: #b2b2b2; -fx-font-size: 32;" />
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>
